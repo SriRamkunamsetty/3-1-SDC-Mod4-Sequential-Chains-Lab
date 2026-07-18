@@ -1,0 +1,6 @@
+{
+  "name": "Sequential Chains Lab",
+  "description": "An interactive environment to design, build, and run multi-step sequential LLM reasoning chains using Gemini, complete with execution history and custom templating.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
